@@ -4,7 +4,7 @@ script and run it to install the `tmplt` binary.
 
 The `tmplt` binary will be installed to `~/bin/tmplt`.
 
-# Install From Binary
+# Binary Release
 You can find the latest binary releases [here](https://github.com/tmrts/tmplt/releases).
 Grab the one the suits your architecture and operating system and start using it.
 
