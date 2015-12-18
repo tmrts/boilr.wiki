@@ -5,11 +5,9 @@ script and run it to install the `tmplt` binary.
 The `tmplt` binary will be installed to `~/bin/tmplt`.
 
 # Building from the Source Code
-Download the source code repository and make sure you have 
-a valid Go development environment. 
+Make sure you have Go installed. 
 
-Then use the following commands in the source code repository:
+Then use the following commands
 ```bash
-godep restore
-go install tmplt.go
+go install github.com/tmrts/tmplt
 ```
