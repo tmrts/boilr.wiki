@@ -1,0 +1,16 @@
+tmplt is a *fast* & *powerful* command-line project templating tool.
+It is written in Go and supports Go templates for project templates.
+
+## Motivation
+
+Coding usually requires a lot of tedious work at the beginning, such as
+creating license files, Makefiles, gathering asset files, creating a working skeleton.
+
+
+## Solution
+
+`tmplt` is a cli-tool with a pragmatic approach to creating projects and 
+eliminating boilerplate coding parts. `tmplt` has the following goals:
+
+- Make creating projects easier and error-free.
+- Eliminate dependencies and create a single binary that is portable.
