@@ -1,1 +1,2 @@
-Welcome to the tmplt wiki!
+- [Introduction](Introduction)
+- [Templates](Templates)
