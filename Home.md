@@ -1,2 +1,4 @@
 - [Introduction](Introduction)
+- [Usage](Usage)
+- [Creating Templates](Creating-Templates)
 - [Templates](Templates)
