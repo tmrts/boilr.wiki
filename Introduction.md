@@ -14,3 +14,7 @@ eliminating boilerplate coding parts. `tmplt` has the following goals:
 
 - Make creating projects easier and error-free.
 - Eliminate dependencies and create a single binary that is portable.
+
+## Where to start?
+After following the [Installation](Installation) page, take a look at the [Usage](Usage)
+page for details on how to start using `tmplt`.
