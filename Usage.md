@@ -1,32 +1,32 @@
 # Usage
-Use `tmplt help` to get the list of available commands.
+Use `boilr help` to get the list of available commands.
 
 ## Download Template
 In order to download a template from a github repository, use the following command:
 
 ```bash 
-tmplt download <github-repo-path> <template-name>
-tmplt download tmrts/tmplt-example example
+boilr download <github-repo-path> <template-name>
+boilr download tmrts/boilr-example example
 ``` 
 
-The downloaded template will be saved to local `tmplt` registry.
+The downloaded template will be saved to local `boilr` registry.
 
 ## Save Local Template
 In order to save a template from filesystem to the template registry use the following command:
 
 ```bash 
-tmplt save <template-path> <template-name>
-tmplt save ~/tmplt-example example
+boilr save <template-path> <template-name>
+boilr save ~/boilr-example example
 ``` 
 
-The saved template will be saved to local `tmplt` registry.
+The saved template will be saved to local `boilr` registry.
 
 ## Use Template
 In order to use a template from template registry use the following command:
 
 ```bash 
-tmplt use <template-name> <target-dir>
-tmplt use example ~/Workspace/example-project/
+boilr use <template-name> <target-dir>
+boilr use example ~/Workspace/example-project/
 ``` 
 
 You will be prompted for values when using a template.
@@ -34,7 +34,7 @@ You will be prompted for values when using a template.
 ## Reporting Issues
 You can report issues **directly from the command-line**. 
 
-Use the command, `tmplt report`.
+Use the command, `boilr report`.
 
 A markdown file will be opened where the first line is the issue title and the rest 
 is the issue body. 
