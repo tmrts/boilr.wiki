@@ -11,9 +11,9 @@ Grab the one the suits your architecture and operating system and start using it
 The `boilr` binary will be installed to `~/bin/boilr`.
 
 # Building from the Source Code
-Make sure you have Go installed. 
+Make sure you have setup a Go >=1.5 development environment. 
 
-Then use the following commands
+Then use the following command
 ```bash
 go install github.com/tmrts/boilr
 ```
