@@ -1,6 +1,6 @@
 # Install Script
 Download the latest version of [install](https://raw.githubusercontent.com/tmrts/boilr/master/install) 
-script, included in every [release](https://github.com/tmrts/boilr/releases), and run it to install the `boilr` binary. The `boilr` binary will be installed to `~/bin/boilr`.
+script, which is also included in every [release](https://github.com/tmrts/boilr/releases), and run it to install the `boilr` binary. The `boilr` binary will be installed to `~/bin/boilr`.
 
 # Binary Release
 You can find the latest binary releases [here](https://github.com/tmrts/boilr/releases).
