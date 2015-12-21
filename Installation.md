@@ -1,5 +1,5 @@
 # Install Script
-Download [install](https://github.com/tmrts/boilr/install) 
+Download [install](https://github.com/tmrts/boilr/releases/download/0.1.0/install) 
 script and run it to install the `boilr` binary.
 
 The `boilr` binary will be installed to `~/bin/boilr`.
