@@ -3,4 +3,4 @@ Here is a list of project templates
 ## Miscellaneous
 - [Apache Spark App in Scala](https://github.com/tmrts/boilr-spark)
 - [Electron Quick Start Template](https://github.com/tmrts/boilr-electron)
-- [License](https://github.com/tmrts/boilr-license)
+- [License Template](https://github.com/tmrts/boilr-license)
