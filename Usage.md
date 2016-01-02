@@ -5,8 +5,8 @@ Use `boilr help` to get the list of available commands.
 In order to download a template from a github repository, use the following command:
 
 ```bash 
-boilr download <github-repo-path> <template-name>
-boilr download tmrts/boilr-license license
+boilr template download <github-repo-path> <template-name>
+boilr template download tmrts/boilr-license license
 ``` 
 
 The downloaded template will be saved to local `boilr` registry.
@@ -15,8 +15,8 @@ The downloaded template will be saved to local `boilr` registry.
 In order to save a template from filesystem to the template registry use the following command:
 
 ```bash 
-boilr save <template-path> <template-name>
-boilr save ~/boilr-license license
+boilr template save <template-path> <template-name>
+boilr template save ~/boilr-license license
 ``` 
 
 The saved template will be saved to local `boilr` registry.
@@ -25,8 +25,8 @@ The saved template will be saved to local `boilr` registry.
 In order to use a template from template registry use the following command:
 
 ```bash 
-boilr use <template-name> <target-dir>
-boilr use license ~/Workspace/example-project/
+boilr template use <template-name> <target-dir>
+boilr template use license ~/Workspace/example-project/
 ``` 
 
 You will be prompted for values when using a template.
