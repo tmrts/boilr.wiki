@@ -6,8 +6,6 @@ script, which is also included in every [release](https://github.com/tmrts/boilr
 You can find the latest binary releases [here](https://github.com/tmrts/boilr/releases).
 Grab the one the suits your architecture and operating system and start using it.
 
-The `boilr` binary will be installed to `~/bin/boilr`.
-
 # Building from the Source Code
 Make sure you have setup a Go >=1.5 development environment. 
 
