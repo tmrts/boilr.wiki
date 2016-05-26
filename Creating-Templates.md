@@ -26,7 +26,7 @@ template/
     LICENSE
     README.md
     {{Name}}.go
-    {{now "Mon Jan 2 15:04:05 -0700 MST 2006"}}.log
+    {{time "Mon Jan 2 15:04:05 -0700 MST 2006"}}.log
 ```
 
 `LICENSE` file:
@@ -61,7 +61,7 @@ During the project creation the home directory path was `{{env "HOME" | toLower}
 File/Directory names can also be templated: 
 
 - `{{Name}}.go` file will be `example-project.go`.
-- `{{now "Mon_Jan_2_15:04_2006"}}.log` file will be formatted with the given example
+- `{{time "Mon_Jan_2_15:04_2006"}}.log` file will be formatted with the given example
 time format using the current time. It will become `Mon_Dec_14_15:08_2015.log`
 
 **Note:**
