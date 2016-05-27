@@ -7,7 +7,7 @@ You can find the latest binary releases [here](https://github.com/tmrts/boilr/re
 Grab the one the suits your architecture and operating system and start using it.
 
 # Building from the Source Code
-Make sure you have setup a Go >=1.5 development environment. 
+Make sure you have setup a Go >=1.6 development environment. 
 
 Then use the following command
 ```bash
