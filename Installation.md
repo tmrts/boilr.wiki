@@ -6,7 +6,7 @@ script, which is also included in every [release](https://github.com/tmrts/boilr
 You can find the latest binary releases [here](https://github.com/tmrts/boilr/releases).
 Grab the one the suits your architecture and operating system and start using it.
 
-# Building from the Source Code
+# Building from Source
 Make sure you have setup a Go >=1.6 development environment and the `$GOPATH` is set. 
 
 Then use the following command
