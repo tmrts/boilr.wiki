@@ -7,7 +7,7 @@ You can find the latest binary releases [here](https://github.com/tmrts/boilr/re
 Grab the one the suits your architecture and operating system and start using it.
 
 # Building from Source
-Make sure you have setup a Go >=1.6 development environment and the `$GOPATH` is set. 
+Make sure you have setup a Go >=1.6 development environment and the `GOPATH` environment variable is configured (see [official docs](https://golang.org/doc/code.html#GOPATH) for instructions). 
 
 Then use the following command
 ```bash
