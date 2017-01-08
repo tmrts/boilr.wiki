@@ -3,6 +3,7 @@ Here is a list of project templates
 ## Applications
 - [Apache Spark App Template for Scala](https://github.com/tmrts/boilr-spark)
 - [Docker Compose PHP Template](https://github.com/rawkode/boilr-docker-compose-php)
+- [Docker Host Vagrant Template](https://github.com/dmstr/vado-ligure)
 - [Electron Quick Start Template](https://github.com/tmrts/boilr-electron)
 - [Makefile](https://github.com/littlemanco/boilr-makefile)
 
