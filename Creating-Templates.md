@@ -16,17 +16,21 @@ file that contains the default values that you'd like to substitute
 }
 ```
 
-Now, create a `template` folder that contains all the files that you'd like to 
-be part of your project template. When using a template, the contents of this 
-folder will be parsed and copied to the target directory requested by user
+Now, create a `template` folder inside your template repository that contains 
+all the files that you'd like to be part of your project template. When using 
+a template, the contents of this folder will be parsed and copied to the target 
+directory requested by user
 
-`template` directory:
-```txt
-template/
-    LICENSE
-    README.md
-    {{Name}}.go
-    {{time "Mon Jan 2 15:04:05 -0700 MST 2006"}}.log
+`my-template` directory:
+
+```tree
+my-template
+├── project.json
+└── template
+    ├── LICENSE
+    ├── README.md
+    ├── {{Name}}.go
+    └── {{time "Mon Jan 2 15:04:05 -0700 MST 2006"}}.log
 ```
 
 `LICENSE` file:
