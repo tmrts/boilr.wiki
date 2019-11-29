@@ -19,7 +19,7 @@ Here is a list of project templates
 
 ### Kubernetes
 - [Kubernetes Namespace](https://github.com/littlemanco/boilr-k8snamespace)
-- [Kuberentes Service](https://github.com/littlemanco/boilr-k8sservice)
+- [Kubernetes Service](https://github.com/littlemanco/boilr-k8sservice)
 - [Kubernetes Deployment](https://github.com/littlemanco/boilr-k8sdeployment)
 
 ### Python
