@@ -1,3 +1,7 @@
+# Go
+Run this from the command line:
+`go install [github.com/BidPal/boilr@latest](http://github.com/BidPal/boilr@latest)`
+
 # Install Script
 Download the latest version of [install](https://raw.githubusercontent.com/tmrts/boilr/master/install) 
 script, which is also included in every [release](https://github.com/tmrts/boilr/releases), and run it to install the `boilr` binary. The `boilr` binary will be installed to `~/bin/boilr`.
