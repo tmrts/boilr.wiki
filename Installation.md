@@ -1,6 +1,6 @@
 # Go
 Run this from the command line:
-`go install [github.com/BidPal/boilr@latest](http://github.com/BidPal/boilr@latest)`
+`go install github.com/BidPal/boilr@latest`
 
 # Install Script
 Download the latest version of [install](https://raw.githubusercontent.com/tmrts/boilr/master/install) 
