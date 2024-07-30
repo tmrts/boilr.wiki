@@ -15,7 +15,7 @@ Make sure you have setup a Go >=1.6 development environment and the `GOPATH` env
 
 Then use the following command
 ```bash
-go get github.com/tmrts/boilr
+go install github.com/tmrts/boilr@latest
 ```
 
 The binary will be installed into `$GOPATH/bin`.
